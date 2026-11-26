@@ -1,0 +1,2 @@
+**12 nov 2026**
+Dari pemeriksaan awal dataset, terdapat 13.611 data dengan 16 fitur dan 7 kelas. Tidak ditemukan data kosong, tetapi terdapat 68 data duplikat yang nantinya akan kami pertimbangkan penanganannya. Data kemudian kami pisahkan menjadi 80% data pengembangan dan 20% data pengujian, lalu dilakukan scaling menggunakan StandardScaler agar skala setiap fitur lebih seragam sebelum digunakan dalam model MLP.
