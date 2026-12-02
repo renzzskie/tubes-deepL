@@ -1,0 +1,2 @@
+Model,Architecture,Hidden_Layers,Hidden_Neurons,Optimizer,Learning_Rate,Batch_Size,Max_Epochs,Patience,Best_Epoch,Best_Training_Accuracy,Best_Validation_Accuracy,Best_Training_Loss,Best_Validation_Loss,Test_Loss,Test_Accuracy,Macro_Precision,Macro_Recall,Macro_F1_Score,Training_Time_Seconds,Total_Parameters
+MLP-07,16-32-32-32-7,3,32,Adam,0.001,32,200,15,33,0.9415022730827332,0.9326257705688477,0.16080474853515625,0.17985546588897705,0.21417587995529175,0.9213732004429679,0.9318926773007246,0.9330152820734566,0.9323371641236983,79.28982758522034,2887
